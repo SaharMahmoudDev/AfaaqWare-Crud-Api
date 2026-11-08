@@ -2,7 +2,7 @@
 
 A bilingual (Arabic/English) dashboard for managing users: create, view, update, and delete, with dark mode and clear feedback alerts.
 
-![User Management Dashboard preview](https://raw.githubusercontent.com/SaharMahmoudDev/SaharMahmoudDev.github.io/main/images/user-dashboard-light.jpg)
+![User Management Dashboard preview](https://raw.githubusercontent.com/SaharMahmoudDev/SaharMahmoudDev.github.io/main/images/user-dashboard-devices.webp)
 
 **Live demo:** https://user-management-dashboard.webcraft-labs.workers.dev/
 
